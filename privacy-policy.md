@@ -19,6 +19,7 @@ The following is saved only on your phone (and watch, if you use the Wear OS app
 - Your prayer and fasting tracker entries and kaza (qaza) counts
 - Dhikr counters, favourite names of Allah, Quran bookmarks and your last-read position
 - Amounts you type into the zakat calculator
+- Your auto-silent times and durations
 - A reference to an azan audio file you choose (the file itself stays where it is)
 - A copy of the Hijri month-start dates downloaded from our public list
 
@@ -54,6 +55,7 @@ All other features (prayer times, calendar, Quran, duas, tracker, zakat, notific
 | Alarms & reminders (exact alarms) | So reminders arrive on time |
 | Run at startup | To restore reminders after the phone restarts |
 | Foreground service (media playback) | To play the azan you chose while the screen is off |
+| Do Not Disturb access | Optional: "Auto silent for salat" quietens the phone at the times you choose and restores it afterwards. The app does not read your notifications or calls |
 | Vibration | Notification and Qibla alignment feedback |
 | Internet | Only for the three features listed above |
 
@@ -104,6 +106,7 @@ Website: touchandsolvesoftware.com
 - নামাজ ও রোজা ট্র্যাকারের তথ্য এবং কাযার হিসাব
 - যিকিরের গণনা, প্রিয় নাম, কুরআনের বুকমার্ক ও শেষ পড়ার স্থান
 - যাকাত হিসাবে দেওয়া পরিমাণ
+- অটো সাইলেন্টের সময় ও স্থায়িত্ব
 - আপনার বাছাই করা আজানের অডিও ফাইলের ঠিকানা
 - আমাদের পাবলিক তালিকা থেকে আনা হিজরি মাস শুরুর তারিখ
 
@@ -127,6 +130,10 @@ Website: touchandsolvesoftware.com
 3. **কুরআন তিলাওয়াতের অডিও:** প্লে চাপলে ওই আয়াত (বা সূরা)-এর অডিও Islamic Network (cdn.islamic.network) থেকে অনলাইনে আসে। কোনো ব্যক্তিগত তথ্য পাঠানো হয় না; তবে যেকোনো ওয়েব অনুরোধের মতো তারা আপনার IP ঠিকানা এবং কোন অডিও ফাইল চাওয়া হলো তা দেখতে পায়। অডিও শুধু বাজার সময়টুকু অস্থায়ীভাবে ফোনে থাকে।
 
 বাকি সব ফিচার সম্পূর্ণ অফলাইনে কাজ করে। কুরআন পড়তে ইন্টারনেট লাগে না, শুধু শুনতে লাগে।
+
+## Do Not Disturb অনুমতি
+
+ঐচ্ছিক। "নামাজে অটো সাইলেন্ট" চালু করলে আপনার বেছে নেওয়া সময়ে অ্যাপ ফোন নীরব করে এবং পরে আগের অবস্থায় ফেরায়। অ্যাপ আপনার নোটিফিকেশন বা কল পড়ে না।
 
 ## শিশু
 
