@@ -1,6 +1,6 @@
 # Privacy Policy — Salat
 
-**Effective date: 11 November 2026**
+**Effective date: 5 December 2026**
 
 Salat ("the app") is a prayer-times app for Muslims in Bangladesh, developed by Engineer Mohammad Omar Faruque Sohel (Touch and Solve Software). This policy explains what information the app uses and how. *বাংলা সংস্করণ নিচে দেওয়া আছে।*
 
@@ -8,7 +8,7 @@ Salat ("the app") is a prayer-times app for Muslims in Bangladesh, developed by 
 
 - The app has **no accounts, no ads, no analytics and no tracking**.
 - We (the developer) **do not collect, receive or store any of your personal information** on any server.
-- Almost everything the app does happens **on your device**. Only two optional features use the internet, described below.
+- Almost everything the app does happens **on your device**. Only three optional features use the internet, described below.
 
 ## Information stored on your device
 
@@ -41,8 +41,9 @@ The app connects to the internet only for:
 
 1. **Mosque finder:** OpenStreetMap Overpass, as described above.
 2. **Hijri date updates:** the app downloads a small public file of Bangladesh moon-sighting dates from GitHub (raw.githubusercontent.com). No personal information is sent; like any web request, GitHub receives your IP address. You can turn this off in Settings.
+3. **Quran recitation audio:** when you tap play, the audio of that ayah (or surah) is streamed from Islamic Network (cdn.islamic.network). No personal information is sent; like any web request, Islamic Network receives your IP address and which audio file was requested. The audio is only kept temporarily on your device while it plays.
 
-All other features (prayer times, calendar, Quran, duas, tracker, zakat, notifications and azan) work completely offline.
+All other features (prayer times, calendar, Quran, duas, tracker, zakat, notifications and azan) work completely offline. Reading the Quran needs no internet; only listening to it does.
 
 ## Permissions
 
@@ -54,7 +55,7 @@ All other features (prayer times, calendar, Quran, duas, tracker, zakat, notific
 | Run at startup | To restore reminders after the phone restarts |
 | Foreground service (media playback) | To play the azan you chose while the screen is off |
 | Vibration | Notification and Qibla alignment feedback |
-| Internet | Only for the two features listed above |
+| Internet | Only for the three features listed above |
 
 ## Children
 
@@ -84,7 +85,7 @@ Website: touchandsolvesoftware.com
 
 # গোপনীয়তা নীতি — সালাত
 
-**কার্যকর তারিখ: ১১ নভেম্বর ২০২৬**
+**কার্যকর তারিখ: ৫ ডিসেম্বর ২০২৬**
 
 "সালাত" বাংলাদেশের মুসলিমদের জন্য একটি নামাজের সময়ের অ্যাপ, তৈরি করেছেন Engineer Mohammad Omar Faruque Sohel (Touch and Solve Software)। অ্যাপটি কোন তথ্য কীভাবে ব্যবহার করে, তা এখানে বলা হলো।
 
@@ -92,7 +93,7 @@ Website: touchandsolvesoftware.com
 
 - অ্যাপে **কোনো অ্যাকাউন্ট, বিজ্ঞাপন, অ্যানালিটিক্স বা ট্র্যাকিং নেই**।
 - আমরা (ডেভেলপার) আপনার **কোনো ব্যক্তিগত তথ্য সংগ্রহ, গ্রহণ বা কোনো সার্ভারে সংরক্ষণ করি না**।
-- অ্যাপের প্রায় সব কাজ **আপনার ফোনেই** হয়। শুধু দুটি ঐচ্ছিক ফিচার ইন্টারনেট ব্যবহার করে (নিচে দেখুন)।
+- অ্যাপের প্রায় সব কাজ **আপনার ফোনেই** হয়। শুধু তিনটি ঐচ্ছিক ফিচার ইন্টারনেট ব্যবহার করে (নিচে দেখুন)।
 
 ## আপনার ফোনে যা সংরক্ষিত থাকে
 
@@ -119,12 +120,13 @@ Website: touchandsolvesoftware.com
 
 ## ইন্টারনেট সংযোগ
 
-অ্যাপ শুধু দুটি কাজে ইন্টারনেট ব্যবহার করে:
+অ্যাপ শুধু তিনটি কাজে ইন্টারনেট ব্যবহার করে:
 
 1. **কাছের মসজিদ:** উপরে বলা OpenStreetMap Overpass।
 2. **হিজরি তারিখ হালনাগাদ:** GitHub থেকে বাংলাদেশের চাঁদ দেখার তারিখের একটি ছোট পাবলিক ফাইল নামায়। কোনো ব্যক্তিগত তথ্য পাঠানো হয় না (যেকোনো ওয়েব অনুরোধের মতো GitHub আপনার IP ঠিকানা দেখতে পায়)। সেটিংস থেকে এটি বন্ধ করা যায়।
+3. **কুরআন তিলাওয়াতের অডিও:** প্লে চাপলে ওই আয়াত (বা সূরা)-এর অডিও Islamic Network (cdn.islamic.network) থেকে অনলাইনে আসে। কোনো ব্যক্তিগত তথ্য পাঠানো হয় না; তবে যেকোনো ওয়েব অনুরোধের মতো তারা আপনার IP ঠিকানা এবং কোন অডিও ফাইল চাওয়া হলো তা দেখতে পায়। অডিও শুধু বাজার সময়টুকু অস্থায়ীভাবে ফোনে থাকে।
 
-বাকি সব ফিচার সম্পূর্ণ অফলাইনে কাজ করে।
+বাকি সব ফিচার সম্পূর্ণ অফলাইনে কাজ করে। কুরআন পড়তে ইন্টারনেট লাগে না, শুধু শুনতে লাগে।
 
 ## শিশু
 
