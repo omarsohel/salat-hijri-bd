@@ -22,6 +22,7 @@ The following is saved only on your phone (and watch, if you use the Wear OS app
 - Your auto-silent times and durations
 - A reference to an azan audio file you choose (the file itself stays where it is)
 - A copy of the Hijri month-start dates downloaded from our public list
+- Recitation audio you have listened to, **only if** you turn on keeping it. You can delete it in Settings; it is not included in Android's device backup
 
 This information never leaves your device through the app. You can delete it at any time by clearing the app's data or uninstalling the app.
 
@@ -42,7 +43,7 @@ The app connects to the internet only for:
 
 1. **Mosque finder:** OpenStreetMap Overpass, as described above.
 2. **Hijri date updates:** the app downloads a small public file of Bangladesh moon-sighting dates from GitHub (raw.githubusercontent.com). No personal information is sent; like any web request, GitHub receives your IP address. You can turn this off in Settings.
-3. **Quran recitation audio:** when you tap play, the audio of that ayah (or surah) is streamed from Islamic Network (cdn.islamic.network). No personal information is sent; like any web request, Islamic Network receives your IP address and which audio file was requested. The audio is only kept temporarily on your device while it plays.
+3. **Quran recitation audio:** when you tap play, the audio of that ayah (or surah) is streamed from Islamic Network (cdn.islamic.network). No personal information is sent; like any web request, Islamic Network receives your IP address and which audio file was requested. By default the audio is only kept temporarily on your device while it plays. If you turn on "Keep listened ayahs on the phone" in Settings, listened ayahs are saved on your device so they can play again without the internet.
 
 All other features (prayer times, calendar, Quran, duas, tracker, zakat, notifications and azan) work completely offline. Reading the Quran needs no internet; only listening to it does.
 
@@ -109,6 +110,7 @@ Website: touchandsolvesoftware.com
 - অটো সাইলেন্টের সময় ও স্থায়িত্ব
 - আপনার বাছাই করা আজানের অডিও ফাইলের ঠিকানা
 - আমাদের পাবলিক তালিকা থেকে আনা হিজরি মাস শুরুর তারিখ
+- শোনা তিলাওয়াতের অডিও — **শুধু** জমা রাখার অপশন চালু করলে। সেটিংস থেকে মুছতে পারেন; এটি Android-এর ডিভাইস ব্যাকআপে যায় না
 
 এসব তথ্য অ্যাপের মাধ্যমে আপনার ফোনের বাইরে যায় না। অ্যাপের ডেটা মুছে বা অ্যাপ আনইনস্টল করে যেকোনো সময় এগুলো মুছতে পারেন।
 
@@ -127,7 +129,7 @@ Website: touchandsolvesoftware.com
 
 1. **কাছের মসজিদ:** উপরে বলা OpenStreetMap Overpass।
 2. **হিজরি তারিখ হালনাগাদ:** GitHub থেকে বাংলাদেশের চাঁদ দেখার তারিখের একটি ছোট পাবলিক ফাইল নামায়। কোনো ব্যক্তিগত তথ্য পাঠানো হয় না (যেকোনো ওয়েব অনুরোধের মতো GitHub আপনার IP ঠিকানা দেখতে পায়)। সেটিংস থেকে এটি বন্ধ করা যায়।
-3. **কুরআন তিলাওয়াতের অডিও:** প্লে চাপলে ওই আয়াত (বা সূরা)-এর অডিও Islamic Network (cdn.islamic.network) থেকে অনলাইনে আসে। কোনো ব্যক্তিগত তথ্য পাঠানো হয় না; তবে যেকোনো ওয়েব অনুরোধের মতো তারা আপনার IP ঠিকানা এবং কোন অডিও ফাইল চাওয়া হলো তা দেখতে পায়। অডিও শুধু বাজার সময়টুকু অস্থায়ীভাবে ফোনে থাকে।
+3. **কুরআন তিলাওয়াতের অডিও:** প্লে চাপলে ওই আয়াত (বা সূরা)-এর অডিও Islamic Network (cdn.islamic.network) থেকে অনলাইনে আসে। কোনো ব্যক্তিগত তথ্য পাঠানো হয় না; তবে যেকোনো ওয়েব অনুরোধের মতো তারা আপনার IP ঠিকানা এবং কোন অডিও ফাইল চাওয়া হলো তা দেখতে পায়। সাধারণত অডিও শুধু বাজার সময়টুকু অস্থায়ীভাবে ফোনে থাকে। সেটিংসে "শোনা আয়াত ফোনে জমা রাখুন" চালু করলে শোনা আয়াত ফোনে জমা থাকে, যাতে পরে ইন্টারনেট ছাড়াই বাজে।
 
 বাকি সব ফিচার সম্পূর্ণ অফলাইনে কাজ করে। কুরআন পড়তে ইন্টারনেট লাগে না, শুধু শুনতে লাগে।
 
