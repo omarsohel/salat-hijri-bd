@@ -7,8 +7,8 @@ Salat ("the app") is a prayer-times app for Muslims in Bangladesh, developed by 
 ## Summary
 
 - The app has **no accounts, no ads, no analytics and no tracking**.
-- We (the developer) **do not collect, receive or store any of your personal information** on any server.
-- Almost everything the app does happens **on your device**. Only three optional features use the internet, described below.
+- The app **does not send us** your name, location, tracker or other personal information. When it downloads files from our library, our server sees your IP address, as with any web request.
+- Almost everything the app does happens **on your device**. Only a few features use the internet, described below.
 
 ## Information stored on your device
 
@@ -39,11 +39,16 @@ Location permission is optional. Without it, the app works with your chosen dist
 
 ## Internet connections
 
-The app connects to the internet only for:
+The app connects to the internet for:
 
 1. **Mosque finder:** OpenStreetMap Overpass, as described above.
 2. **Hijri date updates:** the app downloads a small public file of Bangladesh moon-sighting dates from GitHub (raw.githubusercontent.com). No personal information is sent; like any web request, GitHub receives your IP address. You can turn this off in Settings.
 3. **Quran recitation audio:** when you tap play, the audio of that ayah (or surah) is streamed from Islamic Network (cdn.islamic.network). No personal information is sent; like any web request, Islamic Network receives your IP address and which audio file was requested. By default the audio is only kept temporarily on your device while it plays. If you turn on "Keep listened ayahs on the phone" in Settings, listened ayahs are saved on your device so they can play again without the internet.
+4. **Download library (hadith and tafsir):** when you open the library, the list of files, and any file you choose to download, come from touchandsolvesoftware.com.
+5. **Seerah updates:** when you open the seerah, at most once a day the app checks the same server for a newer version and downloads it if there is one.
+6. **App updates:** the app asks Google Play whether a newer version is available. Google's own policy applies.
+
+For 4 and 5 no personal information is sent. The server does see your IP address and which file was requested, and these may be kept in ordinary server logs.
 
 All other features (prayer times, calendar, Quran, duas, tracker, zakat, notifications and azan) work completely offline. Reading the Quran needs no internet; only listening to it does.
 
@@ -58,7 +63,7 @@ All other features (prayer times, calendar, Quran, duas, tracker, zakat, notific
 | Foreground service (media playback) | To play the azan you chose while the screen is off |
 | Do Not Disturb access | Optional: "Auto silent for salat" quietens the phone at the times you choose and restores it afterwards. The app does not read your notifications or calls |
 | Vibration | Notification and Qibla alignment feedback |
-| Internet | Only for the three features listed above |
+| Internet | Only for the uses listed above |
 
 ## Children
 
@@ -66,7 +71,7 @@ The app is suitable for all ages and does not knowingly collect any information 
 
 ## Data sharing
 
-We do not sell, share or transfer any user information, because we do not collect any.
+We do not sell, share or transfer any user information, because the app does not send us any personal information.
 
 ## Quran text and data sources
 
@@ -95,8 +100,8 @@ Website: touchandsolvesoftware.com
 ## সংক্ষেপে
 
 - অ্যাপে **কোনো অ্যাকাউন্ট, বিজ্ঞাপন, অ্যানালিটিক্স বা ট্র্যাকিং নেই**।
-- আমরা (ডেভেলপার) আপনার **কোনো ব্যক্তিগত তথ্য সংগ্রহ, গ্রহণ বা কোনো সার্ভারে সংরক্ষণ করি না**।
-- অ্যাপের প্রায় সব কাজ **আপনার ফোনেই** হয়। শুধু তিনটি ঐচ্ছিক ফিচার ইন্টারনেট ব্যবহার করে (নিচে দেখুন)।
+- অ্যাপ আপনার নাম, অবস্থান, ট্র্যাকার বা অন্য ব্যক্তিগত তথ্য আমাদের কাছে **পাঠায় না**। লাইব্রেরি থেকে ফাইল নামানোর সময় যেকোনো ওয়েব অনুরোধের মতো আমাদের সার্ভার আপনার IP ঠিকানা দেখতে পায়।
+- অ্যাপের প্রায় সব কাজ **আপনার ফোনেই** হয়। অল্প কয়েকটি ফিচার ইন্টারনেট ব্যবহার করে (নিচে দেখুন)।
 
 ## আপনার ফোনে যা সংরক্ষিত থাকে
 
@@ -125,11 +130,16 @@ Website: touchandsolvesoftware.com
 
 ## ইন্টারনেট সংযোগ
 
-অ্যাপ শুধু তিনটি কাজে ইন্টারনেট ব্যবহার করে:
+অ্যাপ নিচের কাজগুলোতে ইন্টারনেট ব্যবহার করে:
 
 1. **কাছের মসজিদ:** উপরে বলা OpenStreetMap Overpass।
 2. **হিজরি তারিখ হালনাগাদ:** GitHub থেকে বাংলাদেশের চাঁদ দেখার তারিখের একটি ছোট পাবলিক ফাইল নামায়। কোনো ব্যক্তিগত তথ্য পাঠানো হয় না (যেকোনো ওয়েব অনুরোধের মতো GitHub আপনার IP ঠিকানা দেখতে পায়)। সেটিংস থেকে এটি বন্ধ করা যায়।
 3. **কুরআন তিলাওয়াতের অডিও:** প্লে চাপলে ওই আয়াত (বা সূরা)-এর অডিও Islamic Network (cdn.islamic.network) থেকে অনলাইনে আসে। কোনো ব্যক্তিগত তথ্য পাঠানো হয় না; তবে যেকোনো ওয়েব অনুরোধের মতো তারা আপনার IP ঠিকানা এবং কোন অডিও ফাইল চাওয়া হলো তা দেখতে পায়। সাধারণত অডিও শুধু বাজার সময়টুকু অস্থায়ীভাবে ফোনে থাকে। সেটিংসে "শোনা আয়াত ফোনে জমা রাখুন" চালু করলে শোনা আয়াত ফোনে জমা থাকে, যাতে পরে ইন্টারনেট ছাড়াই বাজে।
+4. **ডাউনলোড লাইব্রেরি (হাদীস ও তাফসীর):** লাইব্রেরি খুললে ফাইলের তালিকা এবং আপনি চাইলে বেছে নেওয়া ফাইল touchandsolvesoftware.com থেকে নামে।
+5. **সীরাতের হালনাগাদ:** "সীরাত" খুললে দিনে সর্বোচ্চ একবার একই সার্ভারে নতুন সংস্করণ আছে কিনা দেখা হয়, থাকলে নিজে নেমে আসে।
+6. **অ্যাপ হালনাগাদ:** নতুন সংস্করণ আছে কিনা Google Play-র মাধ্যমে দেখা হয়। এতে Google-এর নীতি প্রযোজ্য।
+
+৪ ও ৫ নম্বরে আপনার কোনো ব্যক্তিগত তথ্য পাঠানো হয় না। তবে সার্ভার আপনার IP ঠিকানা ও কোন ফাইল চাওয়া হলো তা দেখতে পায়, এবং তা সাধারণ সার্ভার লগে থাকতে পারে।
 
 বাকি সব ফিচার সম্পূর্ণ অফলাইনে কাজ করে। কুরআন পড়তে ইন্টারনেট লাগে না, শুধু শুনতে লাগে।
 
@@ -143,7 +153,7 @@ Website: touchandsolvesoftware.com
 
 ## তথ্য শেয়ার
 
-আমরা কোনো তথ্য বিক্রি, শেয়ার বা হস্তান্তর করি না, কারণ আমরা কোনো তথ্য সংগ্রহই করি না।
+আমরা কোনো তথ্য বিক্রি, শেয়ার বা হস্তান্তর করি না, কারণ অ্যাপ কোনো ব্যক্তিগত তথ্য আমাদের কাছে পাঠায় না।
 
 ## নীতির পরিবর্তন
 
