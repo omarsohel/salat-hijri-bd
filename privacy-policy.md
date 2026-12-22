@@ -1,13 +1,13 @@
 # Privacy Policy — Salat
 
-**Effective date: 5 December 2026**
+**Effective date: 22 December 2026**
 
 Salat ("the app") is a prayer-times app for Muslims in Bangladesh, developed by Engineer Mohammad Omar Faruque Sohel (Touch and Solve Software). This policy explains what information the app uses and how. *বাংলা সংস্করণ নিচে দেওয়া আছে।*
 
 ## Summary
 
 - The app has **no accounts, no ads, no analytics and no tracking**.
-- The app **does not send us** your name, location, tracker or other personal information. When it downloads files from our library, our server sees your IP address, as with any web request.
+- The app **does not send us** your name, location, tracker or other personal information. The one exception to note: if you use the mosque finder, your approximate or precise location is sent to the public OpenStreetMap Overpass service (not to us), only for that search and only if you allow location. When it downloads files from our library, our server sees your IP address, as with any web request.
 - Almost everything the app does happens **on your device**. Only a few features use the internet, described below.
 
 ## Information stored on your device
@@ -71,7 +71,7 @@ The app is suitable for all ages and does not knowingly collect any information 
 
 ## Data sharing
 
-We do not sell, share or transfer any user information, because the app does not send us any personal information.
+We do not sell or share any user information, and the app does not send us any personal information. The only data that leaves your device to a third party is the location sent to the OpenStreetMap Overpass service when you use the mosque finder. It is used only to return nearby mosques, is optional, and we do not store it or use it for advertising or any other purpose.
 
 ## Quran text and data sources
 
@@ -93,14 +93,14 @@ Website: touchandsolvesoftware.com
 
 # গোপনীয়তা নীতি — সালাত
 
-**কার্যকর তারিখ: ৫ ডিসেম্বর ২০২৬**
+**কার্যকর তারিখ: ২২ ডিসেম্বর ২০২৬**
 
 "সালাত" বাংলাদেশের মুসলিমদের জন্য একটি নামাজের সময়ের অ্যাপ, তৈরি করেছেন Engineer Mohammad Omar Faruque Sohel (Touch and Solve Software)। অ্যাপটি কোন তথ্য কীভাবে ব্যবহার করে, তা এখানে বলা হলো।
 
 ## সংক্ষেপে
 
 - অ্যাপে **কোনো অ্যাকাউন্ট, বিজ্ঞাপন, অ্যানালিটিক্স বা ট্র্যাকিং নেই**।
-- অ্যাপ আপনার নাম, অবস্থান, ট্র্যাকার বা অন্য ব্যক্তিগত তথ্য আমাদের কাছে **পাঠায় না**। লাইব্রেরি থেকে ফাইল নামানোর সময় যেকোনো ওয়েব অনুরোধের মতো আমাদের সার্ভার আপনার IP ঠিকানা দেখতে পায়।
+- অ্যাপ আপনার নাম, অবস্থান, ট্র্যাকার বা অন্য ব্যক্তিগত তথ্য আমাদের কাছে **পাঠায় না**। একটিমাত্র ব্যতিক্রম: কাছের মসজিদ খুঁজলে (এবং অবস্থানের অনুমতি দিলে) শুধু সেই খোঁজার জন্য আপনার অবস্থান OpenStreetMap-এর পাবলিক Overpass সার্ভারে যায়, আমাদের কাছে নয়। লাইব্রেরি থেকে ফাইল নামানোর সময় যেকোনো ওয়েব অনুরোধের মতো আমাদের সার্ভার আপনার IP ঠিকানা দেখতে পায়।
 - অ্যাপের প্রায় সব কাজ **আপনার ফোনেই** হয়। অল্প কয়েকটি ফিচার ইন্টারনেট ব্যবহার করে (নিচে দেখুন)।
 
 ## আপনার ফোনে যা সংরক্ষিত থাকে
@@ -153,7 +153,7 @@ Website: touchandsolvesoftware.com
 
 ## তথ্য শেয়ার
 
-আমরা কোনো তথ্য বিক্রি, শেয়ার বা হস্তান্তর করি না, কারণ অ্যাপ কোনো ব্যক্তিগত তথ্য আমাদের কাছে পাঠায় না।
+আমরা কোনো তথ্য বিক্রি বা শেয়ার করি না, এবং অ্যাপ কোনো ব্যক্তিগত তথ্য আমাদের কাছে পাঠায় না। ফোনের বাইরে তৃতীয় পক্ষের কাছে যায় শুধু একটি তথ্য: কাছের মসজিদ খুঁজলে অবস্থান OpenStreetMap-এর Overpass সার্ভিসে যায়। এটি শুধু কাছের মসজিদের তালিকা আনতে ব্যবহৃত হয়, ঐচ্ছিক, আমরা এটি জমা রাখি না এবং বিজ্ঞাপন বা অন্য কোনো কাজে ব্যবহার করি না।
 
 ## নীতির পরিবর্তন
 
